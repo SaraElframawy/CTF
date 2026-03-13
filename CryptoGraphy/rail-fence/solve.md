@@ -1,0 +1,9 @@
+## Rail fence cipher 
+...
+...
+...
+w.a.e
+.e.r.
+### that we are then the encode will be "wae er" 
+## Solve 
+[CyberChef key 4](https://gchq.github.io/CyberChef/#recipe=Rail_Fence_Cipher_Decode(4,0)&input=VGEgXzdONkRERGhsZzpXM0RfSDNDMzFOX18wRDNlZiBzSFIwNTNGMzhONDNEMEYgaTMzX19fTkE)
